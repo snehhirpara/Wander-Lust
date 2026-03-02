@@ -1,0 +1,340 @@
+/* ============================= */
+/* GLOBAL SETTINGS */
+/* ============================= */
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif !important;
+  background-color: #f8f9fa;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.container {
+  flex: 1;
+}
+
+/* ============================= */
+/* NAVBAR */
+/* ============================= */
+
+.navbar {
+  height: 5rem;
+  background-color: #ffffff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.fa-brands {
+  color: #fe424d;
+  font-size: 2rem;
+}
+
+.nav-link {
+  color: #222 !important;
+  font-weight: 500;
+  transition: 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #fe424d !important;
+}
+
+/* ============================= */
+/* FOOTER */
+/* ============================= */
+
+footer {
+  background: #ffffff;
+  border-top: 1px solid #eee;
+  margin-top: 60px;
+}
+
+.f-info {
+  max-width: 1200px;
+  margin: auto;
+  padding: 25px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  text-align: center;
+}
+
+/* Social Icons */
+
+.f-info-socials {
+  display: flex;
+  gap: 20px;
+}
+
+.f-info-socials i {
+  font-size: 1.3rem;
+  color: #555;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.f-info-socials i:hover {
+  color: #fe424d;
+  transform: translateY(-3px);
+}
+
+/* Brand Text */
+
+.f-info-brand {
+  font-size: 0.95rem;
+  color: #777;
+  font-weight: 500;
+}
+
+/* Links */
+
+.f-info-links {
+  display: flex;
+  gap: 20px;
+}
+
+.f-info-links a {
+  text-decoration: none;
+  color: #444;
+  font-size: 0.9rem;
+  transition: 0.2s ease;
+}
+
+.f-info-links a:hover {
+  color: #fe424d;
+}
+
+/* ============================= */
+/* INDEX PAGE CARDS */
+/* ============================= */
+
+.listing-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.list-card {
+  border: none !important;
+  margin-bottom: 2rem;
+  border-radius: 18px;
+  overflow: hidden;
+  transition: 0.3s ease;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.list-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.card-img-top {
+  height: 18rem;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 1rem !important;
+}
+
+.card-text {
+  font-size: 0.95rem;
+}
+
+/* Overlay effect */
+.card-img-overlay {
+  opacity: 0;
+  transition: 0.3s ease;
+}
+
+.card-img-overlay:hover {
+  opacity: 0.1;
+  background-color: white;
+}
+
+/* ============================= */
+/* BUTTONS */
+/* ============================= */
+
+.add-btn,
+.edit-btn {
+  background-color: #fe424d !important;
+  border: none !important;
+  color: white !important;
+}
+
+.add-btn:hover,
+.edit-btn:hover {
+  background-color: #e63b45 !important;
+}
+
+/* ============================= */
+/* SHOW PAGE */
+/* ============================= */
+
+.listing-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 60px 0;
+}
+
+.listing-card {
+  width: 950px;
+  display: flex;
+  gap: 40px;
+  background: #ffffff;
+  border-radius: 22px;
+  padding: 35px;
+  transition: all 0.35s ease;
+  box-shadow:
+    0 5px 10px rgba(0, 0, 0, 0.05),
+    0 15px 35px rgba(0, 0, 0, 0.08),
+    0 25px 60px rgba(0, 0, 0, 0.10);
+}
+
+.listing-card:hover {
+  transform: translateY(-8px);
+  box-shadow:
+    0 10px 25px rgba(0, 0, 0, 0.08),
+    0 25px 60px rgba(0, 0, 0, 0.15);
+}
+
+/* Image */
+
+.listing-image-box {
+  flex: 1;
+}
+
+.listing-image-box img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  border-radius: 18px;
+  transition: 0.4s ease;
+}
+
+.listing-card:hover .listing-image-box img {
+  transform: scale(1.04);
+}
+
+/* Content */
+
+.listing-content {
+  flex: 1;
+}
+
+.listing-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.listing-username {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 18px;
+}
+
+.listing-desc {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+.listing-price {
+  font-size: 24px;
+  font-weight: 600;
+  color: #2e7d32;
+  margin-bottom: 8px;
+}
+
+.listing-location {
+  font-size: 15px;
+  color: #666;
+  margin-bottom: 25px;
+}
+
+.listing-actions {
+  display: flex;
+  gap: 15px;
+}
+
+/* ============================= */
+/* REVIEW CARDS */
+/* ============================= */
+
+.card {
+  border-radius: 15px !important;
+  border: none !important;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+  margin-bottom: 1rem;
+}
+
+.card-title {
+  font-weight: 600;
+}
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+
+@media (max-width: 992px) {
+  .listing-card {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .listing-image-box img {
+    height: 300px;
+  }
+}
+
+/* ============================= */
+/* LEGAL PAGES (Privacy & Terms) */
+/* ============================= */
+
+.legal-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 60px 20px;
+  background-color: #f8f9fa;
+}
+
+.legal-card {
+  max-width: 800px;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+.legal-card h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.legal-card h4 {
+  margin-top: 25px;
+  font-weight: 600;
+}
+
+.legal-card p {
+  color: #555;
+  line-height: 1.7;
+  margin-top: 8px;
+}
+
+.last-updated {
+  font-size: 14px;
+  color: #888;
+  margin-bottom: 20px;
+}
+
+.project-note {
+  margin-top: 30px;
+  font-size: 14px;
+  color: #777;
+  font-style: italic;
+}

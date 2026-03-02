@@ -1,0 +1,81 @@
+<style>
+  .btn-search {
+    background-color: #fe424d;
+    color: #fff;
+    border-radius: 25px;
+    padding: 0.5rem 1.2rem;
+    border: none;
+  }
+
+  .btn-search:hover {
+    background-color: #e63b45;
+    color: #fff;
+  }
+
+  .btn-search i {
+    margin-right: 6px;
+  }
+
+  .search-inp {
+    border-radius: 25px;
+    padding: 0.5rem 1.2rem;
+    min-width: 250px;
+  }
+
+  /* Proper center on desktop */
+  @media (min-width: 992px) {
+    .search-form-wrapper {
+      margin: 0 auto;
+    }
+  }
+</style>
+
+<nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top shadow-sm">
+  <div class="container-fluid">
+
+    <!-- Logo -->
+    <a class="navbar-brand fw-bold" href="/listings">
+      <i class="fa-brands fa-airbnb text-danger"></i>
+    </a>
+
+    <!-- Toggle Button -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#navbarNavAltMarkup">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+
+      <!-- Left Side -->
+      <div class="navbar-nav">
+        <a class="nav-link" href="/listings">Explore</a>
+      </div>
+
+      <!-- Center Search -->
+      <div class="search-form-wrapper d-flex justify-content-center flex-grow-1 my-3 my-lg-0">
+        <form class="d-flex" role="search">
+          <input class="form-control me-2 search-inp"
+            type="search"
+            placeholder="Search Destinations"
+            aria-label="Search" />
+          <button class="btn btn-search" type="submit">
+            <i class="fa-solid fa-magnifying-glass"></i>Search
+          </button>
+        </form>
+      </div>
+
+      <!-- Right Side -->
+      <div class="navbar-nav ms-auto align-items-center">
+        <a class="nav-link" href="/listings/new">Airbnb your home</a>
+
+        <% if (!currUser) { %>
+          <a class="nav-link fw-bold" href="/signup">Sign up</a>
+          <a class="nav-link fw-bold" href="/login">Log in</a>
+        <% } else { %>
+          <a class="nav-link fw-bold text-danger" href="/logout">Log out</a>
+        <% } %>
+      </div>
+
+    </div>
+  </div>
+</nav>
